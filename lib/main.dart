@@ -29,6 +29,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: AppConstants.appTitle,
       theme: ThemeData(primarySwatch: Colors.blue),
       home: const HomeScreen(),
